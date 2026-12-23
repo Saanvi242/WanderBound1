@@ -1,0 +1,15 @@
+LHR|London|United Kingdom|Europe|Europe/London|1513635269975-59663e0ac1ad
+EDI|Edinburgh|United Kingdom|Europe|Europe/London|1506377585622-bedcbb027afc
+CDG|Paris|France|Europe|Europe/Paris|1502602898657-3e91760cbb34
+FCO|Rome|Italy|Europe|Europe/Rome|1552832230-c0197dd311b5
+IST|Istanbul|Türkiye|Europe|Europe/Istanbul|1524231757912-21f4fe3a7200
+DXB|Dubai|United Arab Emirates|Asia|Asia/Dubai|1512453979798-5ea266f8880c
+HND|Tokyo|Japan|Asia|Asia/Tokyo|1540959733332-eab4deabeeaf
+SIN|Singapore|Singapore|Asia|Asia/Singapore|1525625293386-3f8f99389edd
+DEL|Delhi|India|Asia|Asia/Kolkata|1587474260584-136574528ed5
+JFK|New York|United States|North America|America/New_York|1480714378408-67cf0d13bc1b
+LAX|Los Angeles|United States|North America|America/Los_Angeles|1534190760961-74e8c1c5c3da
+GIG|Rio de Janeiro|Brazil|South America|America/Sao_Paulo|1483729558449-99ef09a8c325
+CPT|Cape Town|South Africa|Africa|Africa/Johannesburg|1580060839134-75a5edca2e99
+CAI|Cairo|Egypt|Africa|Africa/Cairo|1572252009286-268acec5ca0a
+SYD|Sydney|Australia|Oceania|Australia/Sydney|1506973035872-a4ec16b8e8d9

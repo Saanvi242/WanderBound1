@@ -1,0 +1,35 @@
+{
+  "name": "wanderbound",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "test": "node schedule-test.mjs",
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test:browser": "node world-test.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "type": "module",
+  "dependencies": {
+    "@fontsource-variable/manrope": "^5.3.2",
+    "@fontsource/cormorant-garamond": "^5.3.1",
+    "@fontsource/ibm-plex-mono": "^5.3.2",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "cesium": "^1.148.1",
+    "csv-parse": "^7.0.3",
+    "idb-keyval": "^6.3.0",
+    "playwright": "^1.66.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "typescript": "^7.1.2",
+    "tz-lookup": "^6.1.25",
+    "vite": "^8.4.5"
+  },
+  "private": true,
+  "devDependencies": {
+    "prettier": "^3.10.3"
+  }
+}

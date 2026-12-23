@@ -1,0 +1,152 @@
+[
+  {
+    "code": "LHR",
+    "city": "London",
+    "country": "United Kingdom",
+    "continent": "Europe",
+    "zone": "Europe/London",
+    "name": "London Heathrow Airport",
+    "lat": 51.470748,
+    "lon": -0.459909
+  },
+  {
+    "code": "EDI",
+    "city": "Edinburgh",
+    "country": "United Kingdom",
+    "continent": "Europe",
+    "zone": "Europe/London",
+    "name": "Edinburgh Airport",
+    "lat": 55.950145,
+    "lon": -3.372288
+  },
+  {
+    "code": "CDG",
+    "city": "Paris",
+    "country": "France",
+    "continent": "Europe",
+    "zone": "Europe/Paris",
+    "name": "Charles de Gaulle International Airport",
+    "lat": 49.00896,
+    "lon": 2.554117
+  },
+  {
+    "code": "FCO",
+    "city": "Rome",
+    "country": "Italy",
+    "continent": "Europe",
+    "zone": "Europe/Rome",
+    "name": "Rome–Fiumicino Leonardo da Vinci International Airport",
+    "lat": 41.804532,
+    "lon": 12.251998
+  },
+  {
+    "code": "IST",
+    "city": "Istanbul",
+    "country": "Türkiye",
+    "continent": "Europe",
+    "zone": "Europe/Istanbul",
+    "name": "İstanbul Airport",
+    "lat": 41.274874,
+    "lon": 28.732136
+  },
+  {
+    "code": "DXB",
+    "city": "Dubai",
+    "country": "United Arab Emirates",
+    "continent": "Asia",
+    "zone": "Asia/Dubai",
+    "name": "Dubai International Airport",
+    "lat": 25.24979,
+    "lon": 55.370992
+  },
+  {
+    "code": "HND",
+    "city": "Tokyo",
+    "country": "Japan",
+    "continent": "Asia",
+    "zone": "Asia/Tokyo",
+    "name": "Tokyo Haneda International Airport",
+    "lat": 35.549678,
+    "lon": 139.786958
+  },
+  {
+    "code": "SIN",
+    "city": "Singapore",
+    "country": "Singapore",
+    "continent": "Asia",
+    "zone": "Asia/Singapore",
+    "name": "Singapore Changi Airport",
+    "lat": 1.35019,
+    "lon": 103.994003
+  },
+  {
+    "code": "DEL",
+    "city": "Delhi",
+    "country": "India",
+    "continent": "Asia",
+    "zone": "Asia/Kolkata",
+    "name": "Indira Gandhi International Airport",
+    "lat": 28.55563,
+    "lon": 77.09519
+  },
+  {
+    "code": "JFK",
+    "city": "New York",
+    "country": "United States",
+    "continent": "North America",
+    "zone": "America/New_York",
+    "name": "John F. Kennedy International Airport",
+    "lat": 40.639447,
+    "lon": -73.779317
+  },
+  {
+    "code": "LAX",
+    "city": "Los Angeles",
+    "country": "United States",
+    "continent": "North America",
+    "zone": "America/Los_Angeles",
+    "name": "Los Angeles International Airport",
+    "lat": 33.942501,
+    "lon": -118.407997
+  },
+  {
+    "code": "GIG",
+    "city": "Rio de Janeiro",
+    "country": "Brazil",
+    "continent": "South America",
+    "zone": "America/Sao_Paulo",
+    "name": "Rio de Janeiro Galeão – Tom Jobim International Airport",
+    "lat": -22.809999,
+    "lon": -43.250557
+  },
+  {
+    "code": "CPT",
+    "city": "Cape Town",
+    "country": "South Africa",
+    "continent": "Africa",
+    "zone": "Africa/Johannesburg",
+    "name": "Cape Town International Airport",
+    "lat": -33.97403,
+    "lon": 18.604333
+  },
+  {
+    "code": "CAI",
+    "city": "Cairo",
+    "country": "Egypt",
+    "continent": "Africa",
+    "zone": "Africa/Cairo",
+    "name": "Cairo International Airport",
+    "lat": 30.111534,
+    "lon": 31.396694
+  },
+  {
+    "code": "SYD",
+    "city": "Sydney",
+    "country": "Australia",
+    "continent": "Oceania",
+    "zone": "Australia/Sydney",
+    "name": "Sydney Kingsford Smith International Airport",
+    "lat": -33.946098,
+    "lon": 151.177002
+  }
+]
