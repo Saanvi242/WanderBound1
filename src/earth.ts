@@ -43,7 +43,8 @@ czm_material czm_getMaterial(czm_materialInput i){
  m.diffuse=mix(dark,dayCol,day)+dawnGlow+vec3(.31,.60,.95)*rim*(.28+.72*day);
  return m;
 }`;
-const home = { lon: 27, lat: 24, z: 1 };
+const home = { lon: 78.5, lat: 20, z: 1 };
+const homeSun = new Cartesian3(0.76, 0.59, 0.28);
 const clamp = (v: number, min: number, max: number) =>
   Math.max(min, Math.min(max, v));
 export function earth(canvas: HTMLCanvasElement, low: boolean) {
@@ -98,7 +99,7 @@ export function earth(canvas: HTMLCanvasElement, low: boolean) {
         detailLevel: 0,
         cloudAmount: 1,
         cloudDrift: 0,
-        sunDir: new Cartesian3(0.64, -0.77, 0.25),
+        sunDir: homeSun.clone(),
         haze: 1,
         dayMap: maps[0],
         nightMap: maps[1],
@@ -346,7 +347,7 @@ export function earth(canvas: HTMLCanvasElement, low: boolean) {
       );
       material.uniforms.cloudDrift = ((time * 0.000004) % 1);
     } else if (!air.active) {
-      material.uniforms.sunDir = new Cartesian3(0.64, -0.77, 0.25);
+      material.uniforms.sunDir = homeSun;
       material.uniforms.cloudDrift = 0;
     }
     air.draw(current, manual ? pos : undefined);

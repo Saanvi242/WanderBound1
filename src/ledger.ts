@@ -144,7 +144,7 @@ export function storeFlight(trip?: Trip) {
         store.put(
           {
             number: "WB-" + crypto.randomUUID().slice(0, 8).toUpperCase(),
-            home: first?.from.code || p.from || "LHR",
+            home: first?.from.code || p.from || "HYD",
             name: "",
             photo: "", place:undefined,
             sound: false,
@@ -166,7 +166,7 @@ export function storeFlight(trip?: Trip) {
         );
       else if (!p.location)
         store.put(
-          { ...p, location: last?.to.code || p.from || "LHR" },
+          { ...p, location: last?.to.code || p.from || "HYD" },
           "travel",
         );
     };

@@ -23,8 +23,9 @@ import "./style.css";
 import "./discovery.css";
 
 const defaults = {
-  from: "LHR",
-  location: "LHR",
+  from: "HYD",
+  location: "HYD",
+  homeDefault: "HYD",
   to: "",
   place: undefined as Place | undefined,
   accepted: false,
@@ -624,12 +625,23 @@ async function launch() {
     get<Trip[]>("log"),
     get<Profile>("profile"),
   ]);
+  const trips = log || [];
+  let initial = { ...defaults, ...data };
+  let profile = identity!;
+  if (
+    !data?.homeDefault &&
+    trips.length === 0 &&
+    (!data?.from || data.from === "LHR")
+  ) {
+    initial = { ...initial, from: "HYD", location: "HYD", homeDefault: "HYD" };
+    await set("travel", initial).catch(() => {});
+    if (profile && profile.home === "LHR" && !profile.homeCity?.trim()) {
+      profile = { ...profile, home: "HYD" };
+      await set("profile", profile).catch(() => {});
+    }
+  }
   createRoot(document.getElementById("root")!).render(
-    <App
-      initial={{ ...defaults, ...data }}
-      log={log || []}
-      identity={identity!}
-    />,
+    <App initial={initial} log={trips} identity={profile} />,
   );
 }
 
