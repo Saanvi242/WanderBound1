@@ -11,7 +11,7 @@
   ],
   "headers": [
     {
-      "source": "/(8k_earth_.*\\.jpg|souvenirs\\.png)",
+      "source": "/((?:8k_)?earth_.*\\.(?:jpg|webp)|souvenirs\\.png)",
       "headers": [
         {
           "key": "Cache-Control",

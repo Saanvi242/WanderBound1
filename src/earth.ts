@@ -76,10 +76,11 @@ export function earth(canvas: HTMLCanvasElement, low: boolean) {
   // Decode local imagery before showing the first frame to avoid placeholder textures.
   const maps = ["daymap", "nightmap", "clouds"].map((name) => {
     const image = new Image();
-    image.src = "/8k_earth_" + name + ".jpg";
+    image.src = "/earth_" + name + ".webp";
     return image;
   });
   let ready = false;
+  canvas.parentElement!.style.transition = "opacity 0.55s ease";
   canvas.parentElement!.style.opacity = "0";
   Promise.all(maps.map((m) => m.decode()))
     .then(() => {
